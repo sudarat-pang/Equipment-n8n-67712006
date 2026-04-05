@@ -26,23 +26,37 @@
 
 
                           <div class=" mb-3">
-                              <label class="form-label">รหัสนักศึกษา *</label>
-                              <input type="text" class="form-control" v-model="data.id" required>
+                              <label class="form-label">ชื่อ-นามสกุล *</label>
+                              <input type="text" class="form-control" v-model="data.name" required>
                           </div>
+
+                          <div class="mb-3">
+                            <label class="form-label">แผนก *</label>
+                            <select class="form-select text-center" v-model="data.dept" required>
+                                <option value="" disabled>-- เลือกแผนก --</option>
+                                <option value="บุคคล">บุคคล</option>
+                                <option value="บัญชี">บัญชี</option>
+                                <option value="ไอที">ไอที</option>
+                                <option value="การตลาด">การตลาด</option>
+                                <option value="ประชาสัมพันธ์">ประชาสัมพันธ์</option>
+                            </select>
+                            </div>
+
+                            <div class="mb-3">
+                            <label class="form-label">อุปกรณ์ *</label>
+                            <select class="form-select text-center" v-model="data.equip" required>
+                                <option value="" disabled>-- เลือกอุปกรณ์ --</option>
+                                <option value="กรรไกร">กรรไกร</option>
+                                <option value="เทปกาว">เทปกาว</option>
+                                <option value="ปากกา">ปากกา</option>
+                                <option value="แฟ้มเอกสาร">แฟ้มเอกสาร</option>
+                                <option value="คัตเตอร์">คัตเตอร์</option>
+                            </select>
+                            </div>
 
                           <div class=" mb-3">
-                              <label class="form-label">ชื่อ-นามสกุล *</label>
-                              <input type="text" class="form-control" v-model="data.fullname" required>
-                          </div>
-
-
-                          <div class="mb-3">   
-                              <select class="form-select text-center" v-model="data.department" required>
-                                  <option value="" disabled>-- เลือกคณะ --</option>
-                                  <option value="บริหารธุรกิจ">บริหารธุรกิจ</option>
-                                  <option value="บัญชี">บัญชี</option>
-                                  <option value="เทคโนโลยีสารสนเท">เทคโนโลยีสารสนเทศ</option>
-                              </select>
+                              <label class="form-label">จำนวนที่เบิก *</label>
+                              <input type="text" class="form-control" v-model="data.qty" required>
                           </div>
 
 

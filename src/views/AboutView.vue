@@ -31,19 +31,19 @@
             <thead class="table-primary">
               <tr>
                 <th>#</th>
-                <th>รหัสนักศึกษา</th>
                 <th>ชื่อ-นามสกุล</th>
                 <th>แผนก</th>
-                <th>วันที่ลงทะเบียน</th>
+                <th>รายชื่ออุปกรณ์</th>
+                <th>จำนวนที่เบิก</th>
               </tr>
             </thead>
             <tbody>
               <tr v-for="(item, index) in users" :key="index">
                 <td>{{ index + 1 }}</td>
-                <td>{{ item.id }}</td>
-                <td>{{ item.fullname }}</td>
-                <td>{{ item.department }}</td>
-                <td>{{ item.tdate }}</td>
+                <td>{{ item.name }}</td>
+                <td>{{ item.dept }}</td>
+                <td>{{ item.equip }}</td>
+                <td>{{ item.qty }}</td>
               </tr>
             </tbody>
           </table>
